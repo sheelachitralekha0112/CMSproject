@@ -18,7 +18,7 @@ import com.crm.clientmanagamentsystem.genericlibrary.Seleniumutility;
 import ObjectRepository.Homepage;
 import ObjectRepository.OrganizationPage;
 @Listeners(Listinerimplimation.class)
-public class CreateOrganization extends Baseclass  {
+public class CreateOrganizationTest extends Baseclass  {
 	
     @Test
 	public void create() throws EncryptedDocumentException, IOException {
@@ -31,7 +31,6 @@ public class CreateOrganization extends Baseclass  {
         String email = f.readDataFromExcel("TestingData", 1, 2);
         WebElement address = op.getIndustrydrop();
         Seleniumutility s = new Seleniumutility();
-        Assert.fail();
         s.handledropdownByvisibleText(address, "Engineering");
             String billaddress = f.readDataFromExcel("TestingData", 1, 3);
             String shipaddress = f.readDataFromExcel("TestingData", 1, 4);
